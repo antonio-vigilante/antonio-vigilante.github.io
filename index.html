@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonio Vigilante – Filosofia, pedagogia, nonviolenza</title>
+<meta name="description" content="Antonio Vigilante, docente di Filosofia e Scienze Umane a Siena. Pedagogia critica, nonviolenza, filosofia interculturale: il blog Odnikud, i libri, i progetti.">
+<meta name="author" content="Antonio Vigilante">
+<link rel="canonical" href="https://antonio-vigilante.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Antonio Vigilante">
+<meta property="og:description" content="Scrivo cose. Vedo poca gente. Blog, libri e progetti.">
+<meta property="og:url" content="https://antonio-vigilante.github.io/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://antonio-vigilante.github.io/foto.jpg">
+<meta property="og:image:width" content="612">
+<meta property="og:image:height" content="612">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://antonio-vigilante.github.io/foto.jpg">
+<meta name="twitter:title" content="Antonio Vigilante">
+<meta name="twitter:description" content="Scrivo cose. Vedo poca gente.">
+<link rel="alternate" type="application/rss+xml" title="Odnikud" href="https://odnikud.it/rss.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='black'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EAV%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://antonio-vigilante.github.io/#person",
+  "name": "Antonio Vigilante",
+  "url": "https://antonio-vigilante.github.io/",
+  "image": "https://antonio-vigilante.github.io/foto.jpg",
+  "jobTitle": "Docente di Filosofia e Scienze Umane",
+  "worksFor": {
+    "@type": "EducationalOrganization",
+    "name": "Liceo «Piccolomini»",
+    "address": { "@type": "PostalAddress", "addressLocality": "Siena", "addressCountry": "IT" }
+  },
+  "knowsAbout": ["Nonviolenza", "Pedagogia critica", "Filosofia morale", "Filosofia interculturale", "Didattica della filosofia"],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0000-0003-0001-0332"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0003-0001-0332",
+    "https://odnikud.it/"
+  ]
+}
+</script>
+<style>
+  :root {
+    --text: #000;
+    --muted: #707070;
+    --line: #000;
+    --hair: #dcdcdc;
+    --hover: #0038ff;
+    --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #fff;
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 17px;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:hover { color: var(--hover); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+
+  header {
+    padding: 72px 0 72px;
+    display: grid; grid-template-columns: 1fr 240px;
+    gap: 48px; align-items: end;
+  }
+  .photo { margin: 0; }
+  .photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 20px; }
+  h1 {
+    font-size: clamp(44px, 9vw, 104px);
+    line-height: .92;
+    letter-spacing: -0.045em;
+    margin: 0 0 28px;
+    font-weight: 700;
+  }
+  .motto { font-size: clamp(20px, 2.6vw, 28px); margin: 0; letter-spacing: -0.01em; }
+  .bio { margin: 14px 0 0; max-width: 520px; color: var(--muted); font-size: 17px; }
+
+  /* Blog */
+  .blog {
+    display: block;
+    border-top: 2px solid var(--line);
+    padding: 28px 0 30px;
+  }
+  .blog .row { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+  .blog .name { font-size: clamp(36px, 6vw, 64px); font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
+  .blog .go { font-size: clamp(36px, 6vw, 64px); line-height: 1; }
+  .blog p { margin: 12px 0 0; color: var(--muted); max-width: 620px; }
+  .blog:hover p { color: var(--hover); }
+
+  /* Sections */
+  section { padding-top: 88px; }
+  #in-evidenza { padding-top: 40px; }
+  h2 {
+    font-size: 17px; font-weight: 700; margin: 0 0 0;
+    font-variant-caps: small-caps; letter-spacing: .04em;
+    padding-bottom: 10px; border-bottom: 2px solid var(--line);
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  h2 a { font-size: 15px; font-variant-caps: normal; letter-spacing: 0; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+  /* Index rows */
+  .index { list-style: none; margin: 0; padding: 0; }
+  .index li { border-bottom: 1px solid var(--hair); }
+  .index a, .index .static {
+    display: grid;
+    grid-template-columns: 2.2rem minmax(180px, 1.1fr) 2fr minmax(0, 1fr);
+    gap: 20px;
+    padding: 16px 0;
+    align-items: baseline;
+  }
+  .num { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .t { font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }
+  .d { color: var(--muted); font-size: 15px; }
+  .u { font-size: 13px; color: var(--muted); text-align: right; overflow-wrap: anywhere; }
+  .index a:hover .d, .index a:hover .u, .index a:hover .num { color: var(--hover); }
+
+  /* Featured books */
+  .featured { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; padding-top: 32px; }
+  .fbook { display: grid; grid-template-columns: 150px 1fr; gap: 24px; align-items: start; }
+  .cover {
+    display: block; border-radius: 3px; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 10px 24px -12px rgba(0,0,0,.35);
+    transition: transform .2s;
+  }
+  .cover img { display: block; width: 100%; height: auto; }
+  a.cover:hover { transform: translateY(-3px); }
+  .info h3 { margin: 0; font-size: 26px; letter-spacing: -0.02em; line-height: 1.1; }
+  .info p { margin: 0; }
+  .subt { font-size: 17px; margin-top: 4px !important; }
+  .pubd { font-size: 14px; color: var(--muted); margin-top: 6px !important; }
+  .blurb { font-size: 15px; margin-top: 14px !important; line-height: 1.55; }
+  .more { display: inline-block; margin-top: 14px; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+  /* Books */
+  .books .t { font-style: italic; }
+
+  /* Two columns */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  .plain li { padding: 14px 0; border-bottom: 1px solid var(--hair); }
+  .plain .m { display: block; color: var(--muted); font-size: 14px; }
+
+  /* Contacts */
+  .contacts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
+  .contacts li { border-bottom: 1px solid var(--hair); }
+  .contacts a { display: block; padding: 14px 0; }
+  .contacts .m { display: block; font-size: 13px; color: var(--muted); }
+
+  footer { padding: 104px 0 64px; font-size: 14px; color: var(--muted); }
+  footer p { margin: 0; max-width: 520px; }
+
+  @media (max-width: 720px) {
+    header { padding: 40px 0 48px; grid-template-columns: 1fr 64px; gap: 16px; align-items: start; }
+    .photo { width: 64px; margin-top: 4px; }
+    .photo img { border-radius: 50%; }
+    section { padding-top: 64px; }
+    #in-evidenza { padding-top: 32px; }
+    .index a, .index .static { grid-template-columns: 1.8rem 1fr; gap: 2px 12px; }
+    .index .d, .index .u { grid-column: 2; text-align: left; }
+    .two { grid-template-columns: 1fr; gap: 64px; }
+    .contacts { grid-template-columns: 1fr; }
+    .featured { grid-template-columns: 1fr; gap: 40px; }
+    .fbook { grid-template-columns: 110px 1fr; gap: 18px; }
+    .info h3 { font-size: 22px; }
+  }
+  @media (max-width: 380px) {
+    h1 { font-size: 38px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="intro">
+      <h1>Antonio<br>Vigilante</h1>
+      <p class="motto">Scrivo cose. Vedo poca gente.</p>
+      <p class="bio">Mi occupo di nonviolenza (o quello che ne resta), pedagogia critica, filosofia morale e interculturale e didattica della filosofia.</p>
+    </div>
+    <figure class="photo">
+      <img src="foto.jpg" width="612" height="612" alt="Antonio Vigilante di spalle, con una borsa a tracolla, tra le arcate dell'abbazia di San Galgano">
+    </figure>
+  </header>
+
+  <a class="blog" href="https://odnikud.it">
+    <div class="row"><span class="name">Odnikud</span><span class="go" aria-hidden="true">→</span></div>
+    <p>Il mio blog personale. Sì, credo ancora nei blog personali.</p>
+  </a>
+
+  <section id="in-evidenza">
+    <h2>Libri in evidenza</h2>
+    <div class="featured">
+      <article class="fbook">
+        <a class="cover" href="https://odnikud.it/posts/2026-01-28-senza-cattedra/" aria-hidden="true" tabindex="-1">
+          <img src="senzacattedra.webp" width="499" height="702" alt="">
+        </a>
+        <div class="info">
+          <h3><a href="https://odnikud.it/posts/2026-01-28-senza-cattedra/"><em>Senza cattedra</em></a></h3>
+          <p class="subt">La scuola possibile</p>
+          <p class="pubd">Loescher, Torino 2026</p>
+          <p class="blurb">La scuola non cambia con strumenti nuovi, ma trasformando le relazioni. Una proposta, la sinagogia, in cui studenti e insegnanti decidono insieme che cosa studiare, come farlo e come valutare.</p>
+          <a class="more" href="https://odnikud.it/posts/2026-01-28-senza-cattedra/">Leggi la presentazione →</a>
+        </div>
+      </article>
+      <article class="fbook">
+        <a class="cover" href="https://www.petiteplaisance.it/libri/381-390/389/int389.html" aria-hidden="true" tabindex="-1">
+          <img src="dimoreleggere.jpg" width="350" height="526" alt="" loading="lazy">
+        </a>
+        <div class="info">
+          <h3><a href="https://www.petiteplaisance.it/libri/381-390/389/int389.html"><em>Le dimore leggere</em></a></h3>
+          <p class="subt">Saggio sull'etica buddhista</p>
+          <p class="pubd">Petite Plaisance, Pistoia 2021</p>
+          <p class="blurb">Dai testi del Canone theravāda, una lettura transpersonale dell'etica buddhista in tre tempi: il consolidamento del sé, l'apertura alle quattro dimore divine (benevolenza, compassione, gioia partecipe, equanimità) e il risveglio che lascia andare l'io e la stessa opposizione tra bene e male.</p>
+          <a class="more" href="https://www.petiteplaisance.it/libri/381-390/389/int389.html">Scheda dell'editore →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="libri" class="books">
+    <h2>Altri libri <a href="https://odnikud.it/libri">Bibliografia completa</a></h2>
+    <ul class="index">
+      <li><a href="https://zenodo.org/records/19975665"><span class="num">2026</span><span class="t">Textus</span><span class="d">Manuale pratico di didattica digitale della filosofia</span><span class="u">Zenodo</span></a></li>
+      <li><div class="static"><span class="num">2026</span><span class="t">Danilo Dolci</span><span class="d">Maieutica e sviluppo democratico (a cura, con D. Buraschi e V. Schirripa)</span><span class="u">Ledizioni, Milano</span></div></li>
+      <li><div class="static"><span class="num">2024</span><span class="t">La stanza di fronte</span><span class="d">Tre saggi di filosofia interculturale</span><span class="u">Ledizioni, Milano</span></div></li>
+      <li><a href="https://antonio-vigilante.github.io/svaha/"><span class="num">2019</span><span class="t">La luna nell'acqua</span><span class="d">Una mappa per perdersi nel Dharma del Buddha</span><span class="u">Tethis, Torino</span></a></li>
+    </ul>
+  </section>
+
+  <section id="progetti">
+    <h2>Progetti</h2>
+    <ul class="index">
+      <li><a href="https://www.monimos.org"><span class="num">01</span><span class="t">Mònimos</span><span class="d">Didattica e divulgazione della filosofia in prospettiva interculturale</span><span class="u">monimos.org</span></a></li>
+      <li><a href="https://lucrezio.pages.dev"><span class="num">02</span><span class="t">De rerum natura</span><span class="d">Lucrezio in endecasillabi, con testo latino e guida alla lettura</span><span class="u">lucrezio.pages.dev</span></a></li>
+      <li><a href="https://www.endehors.it"><span class="num">03</span><span class="t">endehors</span><span class="d">Libri ad accesso aperto: tradizioni religiose e spirituali rilette contro il potere</span><span class="u">endehors.it</span></a></li>
+      <li><a href="https://appsutra.netlify.app/"><span class="num">04</span><span class="t">Sutra</span><span class="d">Un ambiente per organizzare letture, note e idee della ricerca</span><span class="u">appsutra.netlify.app</span></a></li>
+      <li><a href="https://tasmat.netlify.app/"><span class="num">05</span><span class="t">Tasmat</span><span class="d">Una web app per creare mappe argomentative</span><span class="u">tasmat.netlify.app</span></a></li>
+      <li><a href="https://github.com/antonio-vigilante/parergon/"><span class="num">06</span><span class="t">Parergon</span><span class="d">Un plugin per KOReader che scrive evidenziazioni, note e un indice personale in una copia del libro EPUB</span><span class="u">github.com/antonio-vigilante/parergon</span></a></li>
+    </ul>
+  </section>
+
+  <section id="attivita">
+    <div class="two">
+      <div>
+        <h2>Attività</h2>
+        <ul class="plain">
+          <li><a href="https://www.educazioneaperta.it/">Direttore responsabile di <em>Educazione Aperta</em></a></li>
+          <li><a href="https://www.ledizioni.it/categoria-prodotto/didattica-scienze-umane-2/ianus-educazione-e-trasformazione-sociale/">Direttore scientifico della collana <em>Ianus. Educazione e trasformazione sociale</em></a><span class="m">Ledizioni, Milano</span></li>
+          <li>Tutor coordinatore A18 Filosofia e Scienze Umane<span class="m">Università di Siena</span></li>
+          <li>Docente di Filosofia e Scienze Umane<span class="m">Liceo «Piccolomini», Siena</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Scrivo anche su</h2>
+        <ul class="plain">
+          <li><a href="https://www.micromega.net/author/antonio-vigilante">MicroMega</a></li>
+          <li><a href="https://gliasinirivista.org/autore/antonio-vigilante/">Gli Asini</a></li>
+          <li><a href="https://laricerca.loescher.it/autori/vigilante/">La ricerca</a><span class="m">Loescher</span></li>
+          <li><a href="https://www.glistatigenerali.com/author/naciketas/">Gli Stati Generali</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <ul class="contacts">
+      <li><a href="mailto:antoniovigilante@etik.com">Email<span class="m">antoniovigilante@etik.com</span></a></li>
+      <li><a href="https://orcid.org/0000-0003-0001-0332">ORCID<span class="m">0000-0003-0001-0332</span></a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>«Ricordati che non è un disonore smarrirsi nell'immensa foresta della vita.»<br>Janusz Korczak</p>
+  </footer>
+
+</div>
+</body>
+</html>
